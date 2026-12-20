@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## Dharshini R (26019277)
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
